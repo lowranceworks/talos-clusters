@@ -8,10 +8,10 @@ machine:
     # Defines the role of the machine within the cluster.
     type: worker
     # The `token` is used by a machine to join the PKI of the cluster.
-    token: ENC[AES256_GCM,data:/KWtaNzVly2w+wVSR3oITmr3AewWuqc=,iv:okwQuHWGePh4pOxjx3oS8C0NYRxM/645a0cKZMvm/vM=,tag:KBouxcm4DiZAjh3B05YCxQ==,type:str]
+    token: ENC[AES256_GCM,data:jKcfygwsLLB6tSz3a9wffX2aXXaUxRE=,iv:rPx4JeOTunMtPBtP52HnbDf/4yf1+OrVhlW2uWquO38=,tag:MGU6Y9OmUx/KFl/rAwW0Fg==,type:str]
     # The root certificate authority of the PKI.
     ca:
-        crt: ENC[AES256_GCM,data:3TYJQwCk0ViT8f4hRIIfXysHOyJ1+GLGJtnFSnloMW61UGGkYtBzqlPhx3VwELxQkZsYtcR3j1adTqKlj9LkVa8ljBZ7B3vH/Oel4wsVL+zV//lf5p/1uE9H7BC6i5zilNEhxsChcYgFqMyoWpt/DDGNHaLIHAhUAoOk4pWe8EoOKPh34WffdT5Ry/J0d8/Sk36muPw1tpvcIyZXmt1nqeJcvFAsnbhqWQRQ8bHI6QoZlqZAZCGYo2JIp7bywu/BD2F/p/h5FmVUTjGVZmtCHPFRF1Y+0Ct1OPsURei5v91mugH2X59p2SuXa9UYeqVXa4wOEgmfJPYI7sx6oGRfv/WyZdddD+pVbspwhqOQv4fUJXs/+i8/me6sx4iEV/o+ueonmi36lhkggAiE7+pB6wdroOKbOYbMmBVxN66dI5KBwbArzL9CV4x9GGmabQvWyDKyYloD40Y5BRgtiUMsn/mP/K1BzsWaSb9Abx66m3aEbjLkdfXtZdbvY+7/OnniHxaTpM29+6JcLnb0BS2bD4V7i1cObBCu33ZCjfYRcuh8eKSjzqLF0bszAlSOk6g8gSpFJDSB8aKyn+G1cmZr/9q4rW5/ohbRKt2u3KIpmIXr+mj55bq1y1pPz2RjlY2o/fR51aVVyHwVPVFX/BWsHUIUO2CSsuN5eDdgdsQR88+nAAYfWE1UKkq53lRsjau5SnOCZLD4oCr29F8HQsPxiyhTgWZ0J94tdjrFGS6E3TccD7ab0Fkz/WLsz35g9YQPDESDSkjQJ1MUWRqouPj8vFHy1zIrPu/kvHIQ5wCW5TynXc4l3ngroXjuhdQaWXuHRihkzgffdkRApmWZPSaVR3a1BTO6PcwAM3lcvQMe/gVQyiia,iv:BvgpJTFR2dcicGQk/TKu09Ml6lirHgLUjUEUeLHSiT8=,tag:AGZwHZAm5R5sJIaHUVt9TQ==,type:str]
+        crt: ENC[AES256_GCM,data:bXymx0E0K+WCgeX/Em+um29nF+PHS4SXIqZ4aVr5aWQJK10iy//f/iluTSPqfATNYl+AVkAcehYxxKCmPhhjdeH2YrrxN5PLGQ+lhlI5rVarqaq2UCw7PTvkwXrM+x/F2As1XZWHEkGJupyeteAxyj0+WkK0NfUH6MmAR3Bd+a1HtH+oF3dzcmaQiR+Fs5XoOtzQUtNCigQAsnUsKX32NWy9OZ8Ihhl/lt7J4/STIABS3X9lWRtgt4UgJU7NKuMUZ6tkQAbZTcs1G1uLv0CjBnUhkzn3lruyVQ2DCqrbu0aSVEJyGuYyOpEoWdkuAyNn7Yo3PZpM+LZv5Pgm1Y7wwjcQ/4JwhEs19x+yHHgvxhRbh5Kk/yD0pOds1Yy726nN0b8oqXvClDxwr9hYgmNf9qxsEwAPvfyumSxdBjsh1qM0pNFITLf/ZnaWb5jfgQCOF9fq0w9BI7MOGdhE3S1IMSQYon4z5cpQztGA52LRC1V9cGUePwYztJ06l9KB3sGe6suh8WdXbHpomqINCnnFh40IzF/3rGw46LNgVtAiwYje9he37S4TgqlSikJ44u4B8aWuyl73lRVdoN00FUeZqURwR3Axi5SyY8FnqzZgf8N13XEwbJN7P6rDIbPz2nClPDCMJxYoeU5ic1m7efqVsvI05j8GVyh/ppihlTwQ1JUWMqgU90kY4iw3isUm/xhqaqc2REDuVyZHe1+0Ita4gwF5n70/XJwblTC1XEAJvGvLveP/qHHNpRyz2ioC2tKDIOwHi9cI0m3NOUWdfqaNmqZLsyXM5Ms379/o8ysvPV6ZjJfweYuTPN8HwMNMt7b6n1owT86aEDBXG7vEe5jab0OGsEczdU5J3pBcB+uptw5u/p8f,iv:ipwssanyIdzGMmuu0kFTISz/E7dwDHWPlxWKz47+4ok=,tag:H+wzabln72R+ixskc3ixwQ==,type:str]
         key: ""
     # Extra certificate subject alternative names for the machine's certificate.
     certSANs:
@@ -381,9 +381,9 @@ machine:
 # Provides cluster specific configuration options.
 cluster:
     # Globally unique identifier for this cluster (base64 encoded random 32 bytes).
-    id: ENC[AES256_GCM,data:jjKvdj0J1kS8UBHuL6/MTMOPLRJt9hTVmFLcXOyUuw7+Ej35FcCuA/+QkeE=,iv:eQocDklBIvveiQx0arD8nGr0LYfD3ccGEH/U8agcUO8=,tag:2d9VIdq4fhoVouqnZIMPlg==,type:str]
+    id: ENC[AES256_GCM,data:Xmo0WpTi76ghlh2NsZFFUBYfwGligMr0Wl6P2rtqWIf4HmEz0cwTU0WnY28=,iv:9bOgBNltM10Qmzm0kqW78Snny6GHoKXioBxXjaWhVPc=,tag:D8y9ISwb7AhJ9cT7lJVBeA==,type:str]
     # Shared secret of cluster (base64 encoded random 32 bytes).
-    secret: ENC[AES256_GCM,data:p4An/m0kgUXm+TSS9CscycwMhoVK4+yUtmwg7WW3lPhd17wDsGUV29u+o84=,iv:eR6CPfoBL8aOk4u0YERkjh3z5ynEylyaWeU6Va9Pn6U=,tag:PZPm/HEuCprIMThOTjb4Nw==,type:str]
+    secret: ENC[AES256_GCM,data:qwnHCkGwDaI8pAEWR93zaDdiOYgR5+/MVnC6FnqXbUwXCV4fq0ZU6TKkhKA=,iv:pSqK0m6PXUvGyf7Z0QLvHw3nyuEAPhWyP6ZfjErwWJM=,tag:EyMQqipoYnoy3sCn7S3dLg==,type:str]
     # Provides control plane specific configuration options.
     controlPlane:
         # Endpoint is the canonical controlplane endpoint, which can be an IP address or a DNS hostname.
@@ -407,10 +407,10 @@ cluster:
             #     urls:
             #         - https://docs.projectcalico.org/archive/v3.20/manifests/canal.yaml
     # The [bootstrap token](https://kubernetes.io/docs/reference/access-authn-authz/bootstrap-tokens/) used to join the cluster.
-    token: ENC[AES256_GCM,data:QCT2uIZxkpkrAKVwrvz/o7Yp1OMGLGA=,iv:XuFaeZzw1NODJiqxjt3vIdhwnIRtj+uBMB9/q3zlTyU=,tag:NxqXcBuTyH47efxkfB05EQ==,type:str]
+    token: ENC[AES256_GCM,data:fzLSvOTNO4VLn52RIw1CQ1ES5R6C++0=,iv:oCLCEnmHai3q8dOAThHB37I/Wvwk35EZcBvHoIWIajg=,tag:pkIjRifsZo+tGPYQyTXjNA==,type:str]
     # The base64 encoded root certificate authority used by Kubernetes.
     ca:
-        crt: ENC[AES256_GCM,data:WuKedto55cr9YMNPKKQEN2QNzLInn7hw/pmYN4aoeYgNsLuU00cV6gCUuI2cAuIlf2GDc4ZXdUprlUu+MIlMecM7xSWf3+HfzVNbdM4MlKnJTRrSUVvoMW0Jr/W52d9Zz3UbEGzh2WaTsJs8qZMQo6Y+yu26cMHkUhJ1TkQ+ZVvI6cftCsqaPUWyoHXHxnA+SLU1gpqjXQm2cBbG8MjlG2qG0q7VPlwpdnbRrmckQnxmDVZrG9eOVQwlIh2OFsmZUGw3yc25nPwjsael6T1hCFbqzOMsaChnDzMauK686jM23Vr9zUz6wRbaRx94Do6pEGUec8DA77dcEWp99ZmRduT6H6JH8tUWS9XJF/geG7yN+OUdOCz/R0keEwVoclKpzyIBC/nwLxMj1ARvS8RyRK9n1djMRxxi25GhlvuuDQW3MrT+Ta8tMIsYmCNj6qaLkTPCDh/5Lo4/FF+Nc5RmjLjtNw/Il2QWg4bhEP2CDnxxtCBD5o4nYWnzO3JGAQCexyRPgK0eHVnR8X5/rFGGfuIAEHcCxAvVo5OZit7IsQ06+/ny5ubfxDn+MX9NS2t7GPDCPyW9PQwFcTgTaWN9cNll6VBE1k+OdlbVdBu52Ao4wDsygVHwE75k5974xt9kP1ZsIkTsKtL4jO+bvLcVD/0TCYCgEfhzquIQ1YZYStn28vNGYRYRtV8PUdw6RdhpZII1Ge5z9NqHnnBLLLNA8rxDEqbuUZaqJVMv9zVCAqstU1G04uOZseDbuD+YVV1QQ9KGaFyvbLYTqnee4iJ21R1Erxa/mgt+wuvOpybJsUwgXXsV/44Sdta5v+N2uAIbLLFIex40O6WF1WrSzeKRx85muV9ND3DrLQMsUfNJLmVg5kkTeEea9EIj4cRX6uowBaMS+huycaMPGTQ8EEvoeUy9cGcbpzRKeAONUiYy3IQHvusNnkWd3V52WOAP+v9+PQhG6xIauTY4a6y9mEtE1WBRhuNymm7bJ8X9SQw3Pj8H/lTs7q/0+SvXYcfcX+IlEpbnTIaC88nBz5iRA0VkAaBgwXREcFnXprMq1Q==,iv:96Q+x2l3yhnZ/49ZeQ/ACZos7cbAnRL/4mcCNZs6tjg=,tag:G4t6AmngYMjrebEatb+ZpQ==,type:str]
+        crt: ENC[AES256_GCM,data:pgR0aYql6oK7tgSxH9eLRhyLLyLQSsU8vACtTBMTfvYLSvKPcu3OpWKRWVPtUaZxPtNeX4S1JsITRnBjjGBl2o8e/HzJe5TK4RCX7JF3DhqXCRhzE+fjfdw45JyNNSbvLcROwpE4+VRKg3UjDXdrLU02JAYiA64jy5+uwhhb+4Kltap1JjbX3DHxgejmWG33Zjzn5XpEVRHbBWJf5PsmOlFNYT+M+x3tU9PxPf7XqMWlNKdMSeGvDubpl45G0CSRIEE+a5miA8vDeNglMwooc2HRhDeGCQN/Z1vcXjqJGkI9SU4ilWXFYV++qmZgV8w8VdUId+yBHm/sVZo2gU1/POXWFb4D3H32SBmCAttamgIQk4pt9LkaWZCtGbLYgiEEgA0egzJDS50EunP4EOPt2lsLgYrkqWwjDLV0xL6oj45D2rsX5ywwOsGQI4KEfISBpwBUEyFSKxEVSSbPAY9U5ge9wktcBNK3DAp+dzMnjEz3U9P64EFtLni6YTx6nAvstiyzIiOS4IRmqt0F1gEsc5zalpnJlszJXwuVGoW4TnOURollCWM8FV+oruCxVW71Xhc42BPQx6JltpRTWq96ONjNwGL18yl5SxUxPk6+nIa+ROKC5cLPSipDii7pChHWe9asDHxHNp2+auoIt2Csxcx+2SD+jU4TvUn80HewDqg5l6BdcGSoFTFWI0K4loiXY+4StFtQkVkpiEsydCtQZ8L8jy8Lk23GNAPpeTkbqBz/1c+4f9nIbiEfyfkknuIEpC0KBtiqei5d13WoizqD0zAH2npVktHTrBuo9ioroFNO/sJvtjW570v++M/zYZL6Iukntq4bC5BhBhb9AhVR2Zc85z9f8OQN3pxgDzwGyQh7yhppIWfh/VM1Saly8lPly9cbCni+H87+aRo6JJrtHKBpF3/dGasUy52Hs4dzEwM4/DRq7rrPCzLB35zBfWNogQ+XFT/Zj5MRrvdG9nJxdlVmQK1frbzLrKM5qYK6ZRFJv2IlmTTZsxWlB4QkYwvnvJqNH3tDB/X8vcAc7bo9cWdTuzwumesW582O2g==,iv:GGPqQbJuUUvV5mm+OM3m+KYF6g7AcskpTaVvN4juw0c=,tag:7XDCLetz4R6j0LJ2xMvKiA==,type:str]
         key: ""
     # Configures cluster member discovery.
     discovery:
@@ -565,20 +565,21 @@ cluster:
 # # Allows running workload on control-plane nodes.
 # allowSchedulingOnControlPlanes: true
 sops:
-    lastmodified: "2026-05-20T21:09:32Z"
-    mac: ENC[AES256_GCM,data:Sgzu3wr4GP794gJt3bRLXvM/clDdRP9jsWNik87Y/BDba4O/0ERFNhDyYNywI1/yGzz04l2tY/n8d5aeNIlnwQGEfEkAFel+ztkvXqFJE/GGGl2eyNgx0aInV+t+wP6yaHxZ5e93iSSLcRFyZp5ib+Xz2mQhjZ+g5jGTzUQGcW8=,iv:mMQvlF21s9gVMxe64hEphIHDbU1EclzdxGEWv3rLJUg=,tag:Jz4Xin4iRwaQ/kOpW3kkQg==,type:str]
+    encrypted_regex: ^(ca|crt|id|secret|secretboxEncryptionSecret|secretboxencryptionsecret|token|bootstraptoken|key|environment|TS_AUTHKEY)$
+    lastmodified: "2026-11-10T05:15:33Z"
+    mac: ENC[AES256_GCM,data:RdtgqOYWGWb3GIbLjc9JNuQENnXbDwODy2U1+UHaNoBGUJvjLNLnv9c276m7kZ/UaaBEmwcHf/M+iomtsvOxkRVkhP4IKNSwSsJGZBnaz10zgqYFqAEl9lakdM21sF3wtRxe37EfP59sq2hpl6xb31+Qxwsvviju7C9JIvjt9TQ=,iv:26WTRmwiQmeduaG65Lu/HbmpTKhpbcuFsai+Ji7Tb0k=,tag:Qy1fiJj25Su+Q7IYHQj/wg==,type:str]
+    mac_only_encrypted: true
     pgp:
-        - created_at: "2026-05-20T21:09:32Z"
+        - created_at: "2026-11-10T05:15:33Z"
           enc: |-
             -----BEGIN PGP MESSAGE-----
 
-            hF4DcDhmFWror8ASAQdAffSAAnr4S2eLj8vopXgl1OTGQeFYLUCWCZ5WbcreFhQw
-            Z+p0LvyA9m8MfBeBLC1U2nSPNJGyzglztDzPdiuI/KIliRNL3yaySeua6EtzAMc1
-            1GgBCQIQtbR+VFtB1DO6L3JelxhQiEsiOktdiVpfeZ+++Xvjo3OUnZxFT4yIBYvW
-            iZccAs2Sb1/1d+ZGv0t9Znd302ItAlm72r7m1HlKLaIyKNGZz3zozSIAum0GhpAd
-            bUXTKyeLA6MzKQ==
-            =e1LI
+            hF4DcDhmFWror8ASAQdA9JuOoAMPwFM+g9dTFB4My5LL6ZcsBxY7MmBiKeOsfUcw
+            Jx7ZiDAmA9DjV9WCq7KMP1Wn7JozEhjqK1V6pa5ChaZEsZXU43STVCXZ4bgnst0B
+            1GYBCQIQ3u+Wt2FVpnKaIPurCUOjCGF/pzt+ePE4dARhBxE2gcQInhPgF5LrkAdF
+            9qvXs8mJXf2NjapVDRaPxbDJrGVu9V8Pz0caSnxNFb9UV0Z/GwFjqU04Zv04txvm
+            /J9Rm1tO6K8=
+            =wvoA
             -----END PGP MESSAGE-----
           fp: 46A08BAEF7DB948F66897A69C6D12C69DB830D3B
-    encrypted_regex: ^(ca|crt|id|secret|secretboxEncryptionSecret|secretboxencryptionsecret|token|bootstraptoken|key|environment|TS_AUTHKEY)$
-    version: 3.10.2
+    version: 3.13.3
