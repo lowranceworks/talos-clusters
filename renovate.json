@@ -1,0 +1,77 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "enabledManagers": ["custom.regex"],
+  "dependencyDashboard": true,
+  "dependencyDashboardApproval": false,
+  "automerge": false,
+  "ignoreUnstable": true,
+  "semanticCommits": "enabled",
+  "separateMajorMinor": true,
+  "separateMinorPatch": true,
+  "separateMultipleMinor": true,
+  "additionalBranchPrefix": "{{packageFileDir}}-",
+  "commitMessageSuffix": "({{parentDir}})",
+  "prBodyNotes": [
+    "Merging this PR records a desired version only. It does not deploy or upgrade any cluster.",
+    "Before merging, check the Talos/Kubernetes compatibility matrix and release-specific upgrade instructions. Perform supported minor-version hops in order; do not skip directly to a later minor release.",
+    "Test in dev before promoting the same version to production. Production PRs are independent proposals, not proof of successful dev rollout."
+  ],
+  "customDatasources": {
+    "talos-factory": {
+      "defaultRegistryUrlTemplate": "https://factory.talos.dev/versions",
+      "format": "json",
+      "transformTemplates": [
+        "{\"releases\": [$map($, function($version) { {\"version\": $version} })], \"sourceUrl\": \"https://github.com/siderolabs/talos\"}"
+      ]
+    }
+  },
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "Update active Talos Image Factory installer tags, preserving the schematic and repository",
+      "managerFilePatterns": ["/^proxmox-homelab/[^/]+/[^/]+/[^/]+/(controlplane|worker)\\.enc\\.yaml$/"],
+      "matchStrings": [
+        "(?:^|\\r?\\n)[ \\t]+image:[ \\t]+(?<depName>factory\\.talos\\.dev/(?:[a-z0-9-]+-)?installer/[a-f0-9]{64}):(?<currentValue>v[0-9]+\\.[0-9]+\\.[0-9]+)(?:[ \\t]+#[^\\r\\n]*)?[ \\t]*(?:\\r?\\n|$)"
+      ],
+      "depTypeTemplate": "talos",
+      "datasourceTemplate": "custom.talos-factory",
+      "versioningTemplate": "semver"
+    },
+    {
+      "customType": "regex",
+      "description": "Discover published tags for active Kubernetes component image repositories",
+      "managerFilePatterns": ["/^proxmox-homelab/[^/]+/[^/]+/[^/]+/(controlplane|worker)\\.enc\\.yaml$/"],
+      "matchStrings": [
+        "(?:^|\\r?\\n)[ \\t]+image:[ \\t]+(?<depName>ghcr\\.io/siderolabs/kubelet|registry\\.k8s\\.io/kube-(?:apiserver|controller-manager|scheduler|proxy)):(?<currentValue>v[0-9]+\\.[0-9]+\\.[0-9]+)(?:[ \\t]+#[^\\r\\n]*)?[ \\t]*(?:\\r?\\n|$)"
+      ],
+      "packageNameTemplate": "{{{depName}}}",
+      "depTypeTemplate": "kubernetes",
+      "datasourceTemplate": "docker",
+      "versioningTemplate": "semver"
+    }
+  ],
+  "packageRules": [
+    {
+      "description": "Group control-plane and worker Talos pins within each cluster",
+      "matchManagers": ["custom.regex"],
+      "matchDepTypes": ["talos"],
+      "groupName": "Talos Linux",
+      "groupSlug": "talos",
+      "prBodyNotes": [
+        "Use talosctl upgrade with the exact reviewed Factory image, one node at a time with health checks. Changing machine.install.image or running apply-config alone does not upgrade an installed Talos OS.",
+        "The schematic selects the extension set; the Talos release selects compatible extension builds, including Tailscale. Review installer repository/platform changes required by newer Talos releases separately."
+      ]
+    },
+    {
+      "description": "Group all Kubernetes component pins and roles within each cluster",
+      "matchManagers": ["custom.regex"],
+      "matchDepTypes": ["kubernetes"],
+      "groupName": "Kubernetes",
+      "groupSlug": "kubernetes",
+      "prBodyNotes": [
+        "Use talosctl upgrade-k8s with the exact reviewed target after checking Talos support. Do not apply all changed component images as an unordered cluster-wide configuration update.",
+        "Check that all grouped components have the same intended target version; registry publication can be staggered. Keep kube-proxy disabled where the cluster uses a replacement."
+      ]
+    }
+  ]
+}
