@@ -4,7 +4,15 @@ creation_rules:
     encrypted_regex: "^(certificate-authority-data|client-certificate-data|client-key-data|ca|crt|key)$"
     pgp: 46A08BAEF7DB948F66897A69C6D12C69DB830D3B
 
-  # All YAML files - encrypt sensitive keys
+  # Talos machine configs - allow bots to update plaintext image versions.
+  # Only encrypted values are MAC-protected; Git review protects plaintext fields.
+  # Match both decrypted source names and committed encrypted names.
+  - path_regex: (^|/)(controlplane|worker)(\.enc)?\.yaml$
+    encrypted_regex: "^(ca|crt|id|secret|secretboxEncryptionSecret|secretboxencryptionsecret|token|bootstraptoken|key|environment|TS_AUTHKEY)$"
+    mac_only_encrypted: true
+    pgp: 46A08BAEF7DB948F66897A69C6D12C69DB830D3B
+
+  # All other YAML files - encrypt sensitive keys and MAC-protect all values
   - path_regex: .*\.yaml$
     encrypted_regex: "^(ca|crt|id|secret|secretboxEncryptionSecret|secretboxencryptionsecret|token|bootstraptoken|key|environment|TS_AUTHKEY)$"
     pgp: 46A08BAEF7DB948F66897A69C6D12C69DB830D3B
